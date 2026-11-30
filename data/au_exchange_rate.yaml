@@ -3,6 +3,7 @@ jurisdiction: Australia
 title: Australian Dollar (AUD/USD)
 category: Economy
 frequency: Month
+release_lag_days: 5
 source: https://www.federalreserve.gov/releases/h10/
 last_updated: 2026-10-31
 collector: collectors/au_exchange_rate.py

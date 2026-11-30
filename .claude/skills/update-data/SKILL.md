@@ -48,8 +48,9 @@ CPI: add the YoY rate only. The index series (base 2011-12=100) stays frozen pen
 ## 5. Freshness and validation
 
 1. For every indicator compare `last_updated` against today and `frequency` using the staleness limits in CLAUDE.md. Anything stale that the source has published must be updated; if the source has not published yet, say so in the summary.
-2. `last_updated` must equal the newest date in the file.
-3. `python build.py` must exit 0 with no traceback.
+2. An indicator is only overdue once today passes the next period end plus its `release_lag_days` (see CLAUDE.md); the status page shows this. If a source's actual publication date drifts from its `release_lag_days`, correct the lag from the source's release calendar.
+3. `last_updated` must equal the newest date in the file.
+4. `python build.py` must exit 0 with no traceback.
 
 ## 6. Line endings and commit
 

@@ -3,6 +3,7 @@ jurisdiction: Australia
 title: GDP Growth
 category: Economy
 frequency: Quarter
+release_lag_days: 65
 source: https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product
 last_updated: 2026-06-30
 collector: collectors/au_gdp.py

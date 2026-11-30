@@ -70,6 +70,7 @@ Every indicator must include the following fields:
   - `3 Year`
 - **source** (string): URL or reference to the authoritative data source
 - **last_updated** (string): ISO date of the most recent data point in the file. Update this every time new data is appended. This is the primary freshness signal — compare against today's date and frequency to determine if the indicator is stale.
+- **release_lag_days** (integer, optional, default 0): Days after a period ends that the source normally publishes it (e.g. 170 for ABS Net Overseas Migration). The next data point is due at the next period end plus this lag, so slow-publishing sources are not shown as Stale between releases. `frequency` is unchanged. Set it from the source's release calendar, not a guess, and shown on the status page (Release lag column). `freshness.py` applies it.
 - **collector** (string, optional): Path to the Python collector script relative to the project root (e.g. `collectors/us_unemployment.py`). If present, `python update.py` will run this script to fetch new data automatically. If absent, the indicator is manually maintained. The script must export a `collect()` function returning `list[tuple]`.
 - **description** (string): Detailed explanation of what the indicator measures, including any special fields or values
 - **graph** (boolean or list): Controls visualization of the indicator

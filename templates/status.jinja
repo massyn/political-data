@@ -20,7 +20,7 @@
     <table class="table table-sm table-hover status-table mb-0">
       <thead>
         <tr>
-          <th>Jurisdiction</th><th>Metric</th><th>Value</th><th>Last updated</th><th>Freshness</th><th>Source</th>
+          <th>Jurisdiction</th><th>Metric</th><th>Value</th><th>Last updated</th><th>Freshness</th><th>Release lag</th><th>Source</th>
         </tr>
       </thead>
       <tbody>
@@ -33,6 +33,7 @@
           <td title="{% if r.freshness.due %}Next data due {{ r.freshness.due }}{% endif %}">
             <span class="fresh-dot fresh-{{ r.freshness.status }}"></span>{{ r.freshness.label }}
           </td>
+          <td>{% if r.freshness.release_lag_days %}{{ r.freshness.release_lag_days }} days{% else %}&ndash;{% endif %}</td>
           <td>{{ r.sourcing }}</td>
         </tr>
         {% endfor %}
