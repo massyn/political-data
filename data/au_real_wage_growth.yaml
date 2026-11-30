@@ -3,6 +3,7 @@ jurisdiction: Australia
 title: Real Wage Growth
 category: Cost of Living
 frequency: Quarter
+release_lag_days: 50
 source: https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/wage-price-index-australia
 last_updated: 2026-09-30
 collector: collectors/au_real_wages.py

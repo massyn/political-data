@@ -51,7 +51,7 @@
   <span class="meta-pill">{{ ind.category }}</span>
   <span class="meta-pill">{{ ind.frequency }}</span>
   <span class="meta-pill fresh-pill fresh-{{ freshness.status }}"
-        title="{% if freshness.due %}Next data {% if freshness.overdue_days %}was due{% else %}due{% endif %} {{ freshness.due }}{% endif %}">
+        title="{% if freshness.due %}Next data {% if freshness.overdue_days %}was due{% else %}due{% endif %} {{ freshness.due }}{% if freshness.release_lag_days %} (source normally publishes {{ freshness.release_lag_days }} days after period end){% endif %}{% endif %}">
     {{ freshness.label }}{% if freshness.overdue_days %} &middot; {{ freshness.overdue_days }} days overdue{% endif %}
   </span>
   <a class="meta-pill text-decoration-none" href="{{ ind._data.source }}" target="_blank" rel="noopener">Source &#8599;</a>

@@ -127,6 +127,14 @@ class Indicator:
         return self._data["frequency"]
 
     @property
+    def release_lag_days(self) -> int:
+        """Days after a period ends that the source normally publishes it."""
+        lag = self._data.get("release_lag_days", 0)
+        if not isinstance(lag, int) or isinstance(lag, bool) or lag < 0:
+            raise ValueError(f"{self.path}: release_lag_days must be a non-negative integer, got {lag!r}")
+        return lag
+
+    @property
     def last_updated(self) -> date | None:
         v = self._data.get("last_updated")
         if not v:

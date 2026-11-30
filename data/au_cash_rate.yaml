@@ -3,6 +3,7 @@ jurisdiction: Australia
 title: RBA Cash Rate Target
 category: Economy
 frequency: Month
+release_lag_days: 5
 source: https://www.rba.gov.au/statistics/cash-rate/
 last_updated: 2026-11-04
 collector: collectors/au_cash_rate.py

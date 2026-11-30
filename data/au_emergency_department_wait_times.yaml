@@ -3,6 +3,7 @@ jurisdiction: Australia
 title: Emergency Department Wait Times
 category: Health
 frequency: Annual
+release_lag_days: 165
 source: https://www.aihw.gov.au/hospitals/topics/emergency-departments/time-spent-in-emergency
 last_updated: 2025-06-30
 description: >

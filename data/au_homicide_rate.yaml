@@ -3,6 +3,7 @@ jurisdiction: Australia
 title: Homicide Victimisation Rate
 category: Safety & Crime
 frequency: Annual
+release_lag_days: 250
 source: https://www.abs.gov.au/statistics/people/crime-and-justice/recorded-crime-victims
 last_updated: 2025-12-31
 collector: collectors/au_homicide_rate.py

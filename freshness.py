@@ -2,7 +2,8 @@
 freshness.py - how overdue an indicator is, measured in frequency cycles.
 
 The next observation is due one cycle after the latest one (a month, quarter,
-year or three years). Once today passes that due date:
+year or three years) plus the source's usual publication delay, release_lag_days
+(0 when not set). Once today passes that due date:
     overdue by up to one cycle   -> "stale"
     overdue by more than a cycle -> "out_of_date"
 Anything not yet overdue is "current".
@@ -11,7 +12,7 @@ Anything not yet overdue is "current".
 from __future__ import annotations
 
 import calendar
-from datetime import date
+from datetime import date, timedelta
 
 CYCLE_MONTHS: dict[str, int] = {"Month": 1, "Quarter": 3, "Annual": 12, "3 Year": 36}
 
@@ -28,16 +29,20 @@ def add_months(d: date, months: int) -> date:
     return date(year, month, last_day if is_month_end else min(d.day, last_day))
 
 
-def freshness(latest: date | None, frequency: str, today: date | None = None) -> dict:
-    """{status, label, due, overdue_days} for the latest observation date."""
+def freshness(
+    latest: date | None, frequency: str, today: date | None = None, release_lag_days: int = 0
+) -> dict:
+    """{status, label, due, overdue_days, release_lag_days} for the latest observation date."""
     if latest is None or frequency not in CYCLE_MONTHS:
-        return {"status": "out_of_date", "label": LABELS["out_of_date"], "due": None, "overdue_days": None}
+        return {"status": "out_of_date", "label": LABELS["out_of_date"], "due": None, "overdue_days": None,
+                "release_lag_days": release_lag_days}
 
     today = today or date.today()
     months = CYCLE_MONTHS[frequency]
-    due = add_months(latest, months)
+    period_end = add_months(latest, months)
+    due = period_end + timedelta(days=release_lag_days)
     overdue = (today - due).days
-    cycle_days = (add_months(due, months) - due).days
+    cycle_days = (add_months(period_end, months) - period_end).days
 
     if overdue <= 0:
         status = "current"
@@ -48,4 +53,5 @@ def freshness(latest: date | None, frequency: str, today: date | None = None) ->
     return {
         "status": status, "label": LABELS[status],
         "due": due.isoformat(), "overdue_days": max(overdue, 0),
+        "release_lag_days": release_lag_days,
     }

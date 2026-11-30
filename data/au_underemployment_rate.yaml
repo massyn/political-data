@@ -3,6 +3,7 @@ jurisdiction: Australia
 title: Underemployment Rate
 category: Employment
 frequency: Month
+release_lag_days: 21
 source: https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia
 last_updated: 2026-10-31
 collector: collectors/au_underemployment.py

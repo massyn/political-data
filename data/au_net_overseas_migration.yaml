@@ -3,6 +3,7 @@ jurisdiction: Australia
 title: Net Overseas Migration
 category: Government
 frequency: Quarter
+release_lag_days: 170
 source: https://www.abs.gov.au/statistics/people/population/national-state-and-territory-population
 last_updated: 2026-03-31
 collector: collectors/au_net_overseas_migration.py

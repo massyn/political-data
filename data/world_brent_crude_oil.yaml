@@ -3,6 +3,7 @@ jurisdiction: World
 title: Brent Crude Oil Price
 category: Economy
 frequency: Month
+release_lag_days: 10
 source: https://www.eia.gov/dnav/pet/pet_pri_spt_s1_m.htm
 last_updated: 2026-10-31
 collector: collectors/world_brent_crude_oil.py

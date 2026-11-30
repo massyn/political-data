@@ -351,7 +351,7 @@ def main() -> None:
             "url":          None if ind.is_overlay else f"{slug}_{ind.id}.html",
             "value":        value,
             "last_updated": ind.last_updated,
-            "freshness":    freshness(ind.last_updated, ind.frequency),
+            "freshness":    freshness(ind.last_updated, ind.frequency, release_lag_days=ind.release_lag_days),
             "sourcing":     "Auto" if ind.collector else "Manual",
         })
     _render(env, "status.jinja", f"{OUTPUT_DIR}/status.html", rows=status_rows, page_id="status")
@@ -384,7 +384,7 @@ def main() -> None:
                 "delta_text":   kpi["delta_text"] if kpi and kpi["delta"] is not None else "",
                 "latest_value": _fmt(cg[0], latest_val),
                 "latest_date":  latest_date,
-                "freshness":    freshness(ind.last_updated, ind.frequency),
+                "freshness":    freshness(ind.last_updated, ind.frequency, release_lag_days=ind.release_lag_days),
                 "y_label":      cg[0].get("y", ""),
             })
 
@@ -440,7 +440,7 @@ def main() -> None:
                     ind=ind,
                     graphs=graphs,
                     kpi=kpi,
-                    freshness=freshness(ind.last_updated, ind.frequency),
+                    freshness=freshness(ind.last_updated, ind.frequency, release_lag_days=ind.release_lag_days),
                     overlays=overlays,
                     table_headers=table_headers,
                     table_rows=table_rows,

@@ -3,6 +3,7 @@ jurisdiction: Australia
 title: Government Debt
 category: Economy
 frequency: Month
+release_lag_days: 10
 source: https://aofm.gov.au/data-hub
 last_updated: 2026-10-31
 collector: collectors/au_government_debt.py

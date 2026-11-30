@@ -3,6 +3,7 @@ jurisdiction: Australia
 title: Median House Price
 category: Housing
 frequency: Quarter
+release_lag_days: 70
 source: https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/residential-property-price-indexes-eight-capital-cities
 last_updated: 2026-06-30
 collector: collectors/au_house_price.py
