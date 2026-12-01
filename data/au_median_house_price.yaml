@@ -5,7 +5,7 @@ category: Housing
 frequency: Quarter
 release_lag_days: 70
 source: https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/residential-property-price-indexes-eight-capital-cities
-last_updated: 2026-06-30
+last_updated: 2026-09-30
 collector: collectors/au_house_price.py
 description: 'Tracks the mean dwelling price across Australia''s eight capital cities as a proxy for housing affordability
   and market conditions. Housing affordability is a critical political issue affecting homeownership rates and cost of living.
@@ -17,7 +17,7 @@ description: 'Tracks the mean dwelling price across Australia''s eight capital c
 graph:
 - x: date
   y: Mean dwelling price (AUD)
-  format: '${:,.0f}'
+  format: ${:,.0f}
   title: Median House Price (AUD)
   overlay_metric: au_prime_minister
   direction: lower_is_better
@@ -48,3 +48,4 @@ graph:
     2025-12-31: 1074700
     2026-03-31: 1108600
     2026-06-30: 1100400.0
+    2026-09-30: 1050200.0
