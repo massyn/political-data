@@ -5,7 +5,7 @@ category: Economy
 frequency: Month
 release_lag_days: 10
 source: https://www.eia.gov/dnav/pet/pet_pri_spt_s1_m.htm
-last_updated: 2026-10-31
+last_updated: 2026-11-30
 collector: collectors/world_brent_crude_oil.py
 description: 'Monthly average spot price of Brent crude oil, the global benchmark, in US dollars per barrel. Data is the US
   Energy Information Administration daily spot price, taken from the Federal Reserve Bank of St. Louis (FRED series MCOILBRENTEU),
@@ -492,3 +492,4 @@ graph:
     2026-08-31: 91.08
     2026-09-30: 114.16
     2026-10-31: 123.93
+    2026-11-30: 95.66
