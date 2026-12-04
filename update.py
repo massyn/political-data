@@ -209,7 +209,8 @@ class Indicator:
 
         Only checked for regular series: Month/Quarter/Annual indicators whose
         every date is a month-end (irregular series such as RBA decisions, and
-        elections, are skipped). Catches collectors that skip periods.
+        elections, are skipped). Catches collectors that skip periods. Periods the
+        source never published are listed under known_gaps in the YAML and skipped.
         """
         step = {"Month": 1, "Quarter": 3, "Annual": 12}.get(self.frequency)
         dates = sorted(date.fromisoformat(d) for d in self.known_dates())
@@ -221,12 +222,14 @@ class Indicator:
             return []
 
         present = {d.year * 12 + d.month for d in dates}
+        known_gaps = {str(g) for g in self._data.get("known_gaps", [])}
         missing = []
         for idx in range(dates[0].year * 12 + dates[0].month, max(present) + 1, step):
             if idx not in present:
                 year, month = divmod(idx - 1, 12)
                 last = date(year + (month + 1) // 12, (month + 1) % 12 + 1, 1) - timedelta(days=1)
-                missing.append(last.isoformat())
+                if last.isoformat() not in known_gaps:
+                    missing.append(last.isoformat())
         return missing
 
     # ── merge & persist ───────────────────────────────────────────────────────
