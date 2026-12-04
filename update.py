@@ -176,6 +176,11 @@ class Indicator:
         return self._data.get("collector")
 
     @property
+    def local_only(self) -> bool:
+        """True when the source blocks CI runners, so the collector only runs on a developer machine."""
+        return bool(self._data.get("local_only", False))
+
+    @property
     def status(self) -> str:
         if not self.is_stale:
             return self.STATUS_CURRENT
@@ -320,8 +325,9 @@ def main() -> None:
         if gaps:
             missing.append(f"{ind.label}: {', '.join(gaps)}")
 
-        if not ind.collector:
-            # Manual indicators have nothing to force; flag them only when overdue.
+        if not ind.collector or (ind.local_only and os.environ.get("GITHUB_ACTIONS")):
+            # Manual indicators (and local-only ones, when running in CI) have nothing
+            # to force; flag them only when overdue.
             if stale:
                 manual.append(f"{ind.label}  (last: {ind.last_updated or 'never'})")
             else:
