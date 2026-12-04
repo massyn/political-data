@@ -6,5 +6,7 @@
 #      then add the entry below. (flagcdn also serves subnational flags, e.g. us-ca.)
 Australia:
   iso: au
+United States:
+  iso: us
 World:
   iso: un

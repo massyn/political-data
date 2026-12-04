@@ -1,0 +1,296 @@
+id: us_president
+jurisdiction: United States
+title: President of the United States
+category: Government
+frequency: 3 Year
+release_lag_days: 365
+source: https://www.archives.gov/presidential-libraries/about/presidents-and-libraries
+last_updated: 2025-01-20
+description: 'Tracks who holds the US presidency, from George Washington to the present. A row is recorded each time a president
+  takes office: at every inauguration, including re-election, and when a vice president takes over mid-term (Tyler, Fillmore,
+  Andrew Johnson, Arthur, Theodore Roosevelt, Coolidge, Truman, Lyndon Johnson, Ford). The date is when the term began, not
+  the election date, because the outgoing president governs until then. Terms began on 4 March until 1933 and on 20 January
+  since. The 1789 row is Washington''s inauguration on 30 April; the 4 March dates for Monroe (1821), Taylor (1849), Hayes
+  (1877) and Wilson (1917) are the constitutional start of the term, when 4 March fell on a Sunday and the public ceremony
+  was held the next day. Party is the party the president belonged to when taking office. Washington is shown as Independent, and Andrew Johnson, who was elected vice president on the National Union ticket with Lincoln, as Democratic. Grover Cleveland and Donald Trump served two
+  non-consecutive terms, so each appears twice. The next change is due at the January 2029 inauguration (release_lag_days
+  stretches the three-year cycle to four years).'
+graph:
+- title: President of the United States
+  data:
+    '1789-04-30':
+      value: George Washington
+      party: Independent
+      colour: '#808080'
+    '1793-03-04':
+      value: George Washington
+      party: Independent
+      colour: '#808080'
+    '1797-03-04':
+      value: John Adams
+      party: Federalist
+      colour: '#7B3F9E'
+    '1801-03-04':
+      value: Thomas Jefferson
+      party: Democratic-Republican
+      colour: '#2E8B57'
+    '1805-03-04':
+      value: Thomas Jefferson
+      party: Democratic-Republican
+      colour: '#2E8B57'
+    '1809-03-04':
+      value: James Madison
+      party: Democratic-Republican
+      colour: '#2E8B57'
+    '1813-03-04':
+      value: James Madison
+      party: Democratic-Republican
+      colour: '#2E8B57'
+    '1817-03-04':
+      value: James Monroe
+      party: Democratic-Republican
+      colour: '#2E8B57'
+    '1821-03-04':
+      value: James Monroe
+      party: Democratic-Republican
+      colour: '#2E8B57'
+    '1825-03-04':
+      value: John Quincy Adams
+      party: Democratic-Republican
+      colour: '#2E8B57'
+    '1829-03-04':
+      value: Andrew Jackson
+      party: Democratic
+      colour: '#0015BC'
+    '1833-03-04':
+      value: Andrew Jackson
+      party: Democratic
+      colour: '#0015BC'
+    '1837-03-04':
+      value: Martin Van Buren
+      party: Democratic
+      colour: '#0015BC'
+    '1841-03-04':
+      value: William Henry Harrison
+      party: Whig
+      colour: '#D4A017'
+    '1841-04-04':
+      value: John Tyler
+      party: Whig
+      colour: '#D4A017'
+    '1845-03-04':
+      value: James K. Polk
+      party: Democratic
+      colour: '#0015BC'
+    '1849-03-04':
+      value: Zachary Taylor
+      party: Whig
+      colour: '#D4A017'
+    '1850-07-09':
+      value: Millard Fillmore
+      party: Whig
+      colour: '#D4A017'
+    '1853-03-04':
+      value: Franklin Pierce
+      party: Democratic
+      colour: '#0015BC'
+    '1857-03-04':
+      value: James Buchanan
+      party: Democratic
+      colour: '#0015BC'
+    '1861-03-04':
+      value: Abraham Lincoln
+      party: Republican
+      colour: '#E81B23'
+    '1865-03-04':
+      value: Abraham Lincoln
+      party: Republican
+      colour: '#E81B23'
+    '1865-04-15':
+      value: Andrew Johnson
+      party: Democratic
+      colour: '#0015BC'
+    '1869-03-04':
+      value: Ulysses S. Grant
+      party: Republican
+      colour: '#E81B23'
+    '1873-03-04':
+      value: Ulysses S. Grant
+      party: Republican
+      colour: '#E81B23'
+    '1877-03-04':
+      value: Rutherford B. Hayes
+      party: Republican
+      colour: '#E81B23'
+    '1881-03-04':
+      value: James A. Garfield
+      party: Republican
+      colour: '#E81B23'
+    '1881-09-19':
+      value: Chester A. Arthur
+      party: Republican
+      colour: '#E81B23'
+    '1885-03-04':
+      value: Grover Cleveland
+      party: Democratic
+      colour: '#0015BC'
+    '1889-03-04':
+      value: Benjamin Harrison
+      party: Republican
+      colour: '#E81B23'
+    '1893-03-04':
+      value: Grover Cleveland
+      party: Democratic
+      colour: '#0015BC'
+    '1897-03-04':
+      value: William McKinley
+      party: Republican
+      colour: '#E81B23'
+    '1901-03-04':
+      value: William McKinley
+      party: Republican
+      colour: '#E81B23'
+    '1901-09-14':
+      value: Theodore Roosevelt
+      party: Republican
+      colour: '#E81B23'
+    '1905-03-04':
+      value: Theodore Roosevelt
+      party: Republican
+      colour: '#E81B23'
+    '1909-03-04':
+      value: William Howard Taft
+      party: Republican
+      colour: '#E81B23'
+    '1913-03-04':
+      value: Woodrow Wilson
+      party: Democratic
+      colour: '#0015BC'
+    '1917-03-04':
+      value: Woodrow Wilson
+      party: Democratic
+      colour: '#0015BC'
+    '1921-03-04':
+      value: Warren G. Harding
+      party: Republican
+      colour: '#E81B23'
+    '1923-08-02':
+      value: Calvin Coolidge
+      party: Republican
+      colour: '#E81B23'
+    '1925-03-04':
+      value: Calvin Coolidge
+      party: Republican
+      colour: '#E81B23'
+    '1929-03-04':
+      value: Herbert Hoover
+      party: Republican
+      colour: '#E81B23'
+    '1933-03-04':
+      value: Franklin D. Roosevelt
+      party: Democratic
+      colour: '#0015BC'
+    '1937-01-20':
+      value: Franklin D. Roosevelt
+      party: Democratic
+      colour: '#0015BC'
+    '1941-01-20':
+      value: Franklin D. Roosevelt
+      party: Democratic
+      colour: '#0015BC'
+    '1945-01-20':
+      value: Franklin D. Roosevelt
+      party: Democratic
+      colour: '#0015BC'
+    '1945-04-12':
+      value: Harry S. Truman
+      party: Democratic
+      colour: '#0015BC'
+    '1949-01-20':
+      value: Harry S. Truman
+      party: Democratic
+      colour: '#0015BC'
+    '1953-01-20':
+      value: Dwight D. Eisenhower
+      party: Republican
+      colour: '#E81B23'
+    '1957-01-20':
+      value: Dwight D. Eisenhower
+      party: Republican
+      colour: '#E81B23'
+    '1961-01-20':
+      value: John F. Kennedy
+      party: Democratic
+      colour: '#0015BC'
+    '1963-11-22':
+      value: Lyndon B. Johnson
+      party: Democratic
+      colour: '#0015BC'
+    '1965-01-20':
+      value: Lyndon B. Johnson
+      party: Democratic
+      colour: '#0015BC'
+    '1969-01-20':
+      value: Richard Nixon
+      party: Republican
+      colour: '#E81B23'
+    '1973-01-20':
+      value: Richard Nixon
+      party: Republican
+      colour: '#E81B23'
+    '1974-08-09':
+      value: Gerald Ford
+      party: Republican
+      colour: '#E81B23'
+    '1977-01-20':
+      value: Jimmy Carter
+      party: Democratic
+      colour: '#0015BC'
+    '1981-01-20':
+      value: Ronald Reagan
+      party: Republican
+      colour: '#E81B23'
+    '1985-01-20':
+      value: Ronald Reagan
+      party: Republican
+      colour: '#E81B23'
+    '1989-01-20':
+      value: George H. W. Bush
+      party: Republican
+      colour: '#E81B23'
+    '1993-01-20':
+      value: Bill Clinton
+      party: Democratic
+      colour: '#0015BC'
+    '1997-01-20':
+      value: Bill Clinton
+      party: Democratic
+      colour: '#0015BC'
+    '2001-01-20':
+      value: George W. Bush
+      party: Republican
+      colour: '#E81B23'
+    '2005-01-20':
+      value: George W. Bush
+      party: Republican
+      colour: '#E81B23'
+    '2009-01-20':
+      value: Barack Obama
+      party: Democratic
+      colour: '#0015BC'
+    '2013-01-20':
+      value: Barack Obama
+      party: Democratic
+      colour: '#0015BC'
+    '2017-01-20':
+      value: Donald Trump
+      party: Republican
+      colour: '#E81B23'
+    '2021-01-20':
+      value: Joe Biden
+      party: Democratic
+      colour: '#0015BC'
+    '2025-01-20':
+      value: Donald Trump
+      party: Republican
+      colour: '#E81B23'
