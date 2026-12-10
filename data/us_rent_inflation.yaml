@@ -5,7 +5,7 @@ category: Housing
 frequency: Month
 release_lag_days: 15
 source: https://www.bls.gov/cpi/
-last_updated: 2026-09-30
+last_updated: 2026-11-30
 collector: collectors/us_rent_inflation.py
 known_gaps:
 - 2025-10-31
@@ -461,3 +461,4 @@ graph:
     2026-07-31: 2.9
     2026-08-31: 2.8
     2026-09-30: 2.8
+    2026-11-30: 3.0

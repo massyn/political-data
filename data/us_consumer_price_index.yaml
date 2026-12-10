@@ -5,7 +5,7 @@ category: Cost of Living
 frequency: Month
 release_lag_days: 15
 source: https://www.bls.gov/cpi/
-last_updated: 2026-09-30
+last_updated: 2026-11-30
 collector: collectors/us_consumer_price_index.py
 known_gaps:
 - 2025-10-31
@@ -463,6 +463,7 @@ graph:
     2026-07-31: 3.3
     2026-08-31: 3.4
     2026-09-30: 3.7
+    2026-11-30: 3.7
 - x: date
   y: CPI index value (1982-84 = 100)
   format: '{:.1f}'
@@ -909,3 +910,4 @@ graph:
     2026-07-31: 332.8
     2026-08-31: 334.1
     2026-09-30: 336.3
+    2026-11-30: 337.2
