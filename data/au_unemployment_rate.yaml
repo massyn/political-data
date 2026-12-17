@@ -5,7 +5,7 @@ category: Employment
 frequency: Month
 release_lag_days: 21
 source: https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia
-last_updated: 2026-10-31
+last_updated: 2026-11-30
 collector: collectors/au_unemployment.py
 description: 'Tracks Australia''s unemployment rate — the percentage of people in the labour force who are actively seeking
   work but unable to find employment. A key indicator of economic health and labour market conditions. Value is the seasonally
@@ -222,3 +222,4 @@ graph:
     2026-08-31: 4.7
     2026-09-30: 4.7
     2026-10-31: 4.9
+    2026-11-30: 4.8

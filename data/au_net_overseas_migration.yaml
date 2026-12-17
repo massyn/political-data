@@ -5,7 +5,7 @@ category: Government
 frequency: Quarter
 release_lag_days: 170
 source: https://www.abs.gov.au/statistics/people/population/national-state-and-territory-population
-last_updated: 2026-03-31
+last_updated: 2026-06-30
 collector: collectors/au_net_overseas_migration.py
 description: 'Net overseas migration to Australia (permanent, temporary and returning arrivals less departures) in the year
   ending each quarter, summed from the ABS quarterly population components. Published by the ABS about six months after the
@@ -195,3 +195,4 @@ graph:
     2025-09-30: 307000
     2025-12-31: 298800
     2026-03-31: 292100
+    2026-06-30: 286400
