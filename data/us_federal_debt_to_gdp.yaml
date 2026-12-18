@@ -5,7 +5,7 @@ category: Economy
 frequency: Quarter
 release_lag_days: 90
 source: https://fred.stlouisfed.org/series/GFDEGDQ188S
-last_updated: 2026-06-30
+last_updated: 2026-09-30
 collector: collectors/us_federal_debt_to_gdp.py
 description: US federal government gross debt as a percentage of gross domestic product, from the US Treasury and the Bureau
   of Economic Analysis via FRED (series GFDEGDQ188S), quarterly from 1990. Dividing by GDP shows whether debt is growing faster
@@ -165,3 +165,4 @@ graph:
     2025-12-31: 122.4
     2026-03-31: 122.4
     2026-06-30: 121.2
+    2026-09-30: 121.5
