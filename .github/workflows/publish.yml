@@ -38,3 +38,19 @@ jobs:
           wranglerVersion: "4.166.0"
           command: pages deploy ./dist --project-name=political-data
           gitHubToken: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Notify ntfy (failure)
+        if: failure()
+        continue-on-error: true
+        run: |
+          curl -fsS --max-time 20 \
+            -H "Title: political-data" \
+            -H "Priority: high" \
+            -H "Tags: rotating_light" \
+            -d "Publish failed" \
+            "https://ntfy.sh/${{ secrets.NTFY_BUILD }}"
+
+      - name: Ping healthcheck
+        if: always()
+        continue-on-error: true
+        run: curl -fsS --max-time 20 --retry 3 "${{ secrets.HEALTHCHECK }}"
