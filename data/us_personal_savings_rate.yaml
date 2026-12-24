@@ -5,7 +5,7 @@ category: Economy
 frequency: Month
 release_lag_days: 30
 source: https://www.bea.gov/data/income-saving/personal-saving-rate
-last_updated: 2026-10-31
+last_updated: 2026-11-30
 collector: collectors/us_personal_savings_rate.py
 description: Personal saving as a percentage of disposable personal income, from the Bureau of Economic Analysis via FRED
   (series PSAVERT), monthly from 1990. Shows how much of their income households are putting aside, a measure of their financial
@@ -460,3 +460,4 @@ graph:
     2026-08-31: 3.9
     2026-09-30: 3.6
     2026-10-31: 4.1
+    2026-11-30: 4.2
