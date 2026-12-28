@@ -9,6 +9,7 @@ last_updated: 2026-11-30
 collector: collectors/us_consumer_price_index.py
 known_gaps:
 - 2025-10-31
+- 2026-10-31
 description: Inflation in the US Consumer Price Index for All Urban Consumers (CPI-U, all items, seasonally adjusted), from
   the Bureau of Labor Statistics via FRED (series CPIAUCSL), monthly from 1990. The first chart is the change on the same
   month a year earlier, which is how fast prices are rising; the second is the index itself (1982-84 = 100), which shows how
@@ -910,4 +911,5 @@ graph:
     2026-07-31: 332.8
     2026-08-31: 334.1
     2026-09-30: 336.3
+    2026-10-31: 337.5
     2026-11-30: 337.2
