@@ -9,6 +9,7 @@ last_updated: 2026-11-30
 collector: collectors/us_rent_inflation.py
 known_gaps:
 - 2025-10-31
+- 2026-10-31
 description: Annual change in the CPI rent of primary residence index (seasonally adjusted), from the Bureau of Labor Statistics
   via FRED (series CUSR0000SEHA), monthly from 1990. Measures how fast what existing renters pay is rising. Lower is better.
   October 2025 was never published (federal government shutdown), so that month and October 2026, which needs it as a base,
